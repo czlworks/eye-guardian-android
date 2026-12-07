@@ -1,0 +1,19 @@
+EyeGuard / 眼睛守护
+Copyright 2026 EyeGuard contributors
+
+Original project source code, scripts, and documentation are licensed under
+the Apache License, Version 2.0. See LICENSE.
+
+This distribution contains third-party components under separate licenses.
+In particular, MobileFaceNet is distributed with its original MIT notice,
+and Google ML Kit / Google SDK artifacts remain subject to Google's terms.
+See licenses/THIRD_PARTY_NOTICES.md, licenses/DEPENDENCY_LICENSES.txt, and
+the original notices in licenses/ for attribution and redistribution terms.
+
+The screen-to-face distance geometry was informed by Philipp Beau's
+Android-Screen-to-Face-Distance-Measurement (MIT, 2018). Its old Android
+implementation was not copied into this project.
+
+The launcher artwork was supplied by the project owner. No ownership of
+third-party trademarks, photographs, model weights, or other external
+materials is claimed by this project's Apache-2.0 license.
